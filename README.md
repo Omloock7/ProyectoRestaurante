@@ -106,3 +106,26 @@ Además de las 5 historias base (`HU01` a `HU05`), el equipo redactó e implemen
 
 ### 1. Diagrama de Clases (Modelo de Dominio) - Modelo Entidad-Relación (Base de Datos MySQL)
 ![Diagrama de Clases](docs/Diagrama-UML-modelo-entidad-relación.png)
+
+## Evidencias
+
+### Inicio
+![inicio](docs/inicio.png)
+
+### Selección Usuario
+![inicio](docs/seleccion-usuario.png)
+
+### Creación pedidos
+![inicio](docs/creacion-pedido.png)
+
+### Pedidos y Estados
+![inicio](docs/pedidos-y-estados.png)
+
+### Registro Clientes
+![inicio](docs/registro-clientes.png)
+
+### Registro Categorias
+![inicio](docs/registro-categorias.png)
+
+### Registro Productos
+![inicio](docs/registro-productos.png)
