@@ -101,3 +101,8 @@ Además de las 5 historias base (`HU01` a `HU05`), el equipo redactó e implemen
    ```text
    http://localhost:8080/
    ```
+
+## 🏗️ Arquitectura y Modelos del Sistema
+
+### 1. Diagrama de Clases (Modelo de Dominio) - Modelo Entidad-Relación (Base de Datos MySQL)
+![Diagrama de Clases](docs/Diagrama-UML-modelo-entidad-relación.png)
